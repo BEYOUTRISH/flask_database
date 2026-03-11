@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+
+<div class="col-md-6">
+
+<div class="card shadow p-4">
+
+<h4 class="text-center mb-4">Update Grades</h4>
+
+<form method="POST">
+
+<label class="form-label">Machine Learning</label>
+<input type="text" name="ML" class="form-control mb-3" placeholder="O / E / A / B">
+
+<label class="form-label">Artificial Intelligence</label>
+<input type="text" name="AI" class="form-control mb-3" placeholder="O / E / A / B">
+
+<label class="form-label">NLP</label>
+<input type="text" name="NLP" class="form-control mb-3" placeholder="O / E / A / B">
+
+<label class="form-label">UHV</label>
+<input type="text" name="UHV" class="form-control mb-3" placeholder="O / E / A / B">
+
+<label class="form-label">AD Lab</label>
+<input type="text" name="AD_LAB" class="form-control mb-3" placeholder="O / E / A / B">
+
+<label class="form-label">AI Lab</label>
+<input type="text" name="AI_LAB" class="form-control mb-3" placeholder="O / E / A / B">
+
+<label class="form-label">HMC</label>
+<input type="text" name="HMC" class="form-control mb-4" placeholder="O / E / A / B">
+
+<button class="btn btn-warning w-100">
+Update Grades
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

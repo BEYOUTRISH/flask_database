@@ -1,0 +1,43 @@
+{% extends "auth_base.html" %}
+
+{% block content %}
+
+<h3 class="text-center mb-4">Student Login</h3>
+
+<form method="POST">
+
+<input 
+type="email"
+name="email"
+class="form-control mb-3"
+placeholder="Email"
+required>
+
+<input 
+type="password"
+name="password"
+class="form-control mb-3"
+placeholder="Password"
+required>
+
+<button class="btn btn-primary w-100 mb-3">
+Login
+</button>
+
+</form>
+
+<div class="text-center">
+
+<p class="mb-2">Don't have an account?</p>
+
+<a class="btn btn-success w-100 mb-2" href="/signup">
+Create Account
+</a>
+
+<a class="btn btn-dark w-100" href="/admin-login">
+Admin Login
+</a>
+
+</div>
+
+{% endblock %}

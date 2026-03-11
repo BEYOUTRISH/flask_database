@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="mb-4">My Profile</h2>
+
+<div class="row g-4">
+
+<!-- UPDATE PROFILE -->
+
+<div class="col-md-6">
+
+<div class="card profile-card shadow p-4">
+
+<h4 class="mb-3">Update Profile</h4>
+
+<form action="/update_profile" method="POST">
+
+<label class="form-label">Username</label>
+<input 
+class="form-control mb-3" 
+name="username" 
+value="{{ user.username }}"
+required>
+
+<label class="form-label">Email</label>
+<input 
+class="form-control mb-3" 
+name="email" 
+value="{{ user.email }}"
+required>
+
+<button class="btn btn-primary w-100">
+Update Profile
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+<!-- CHANGE PASSWORD -->
+
+<div class="col-md-6">
+
+<div class="card profile-card shadow p-4">
+
+<h4 class="mb-3">Change Password</h4>
+
+<form action="/change_password" method="POST">
+
+<label class="form-label">Old Password</label>
+<input 
+class="form-control mb-3" 
+type="password" 
+name="old_password"
+placeholder="Enter old password"
+required>
+
+<label class="form-label">New Password</label>
+<input 
+class="form-control mb-3" 
+type="password" 
+name="new_password"
+placeholder="Enter new password"
+required>
+
+<button class="btn btn-danger w-100">
+Change Password
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

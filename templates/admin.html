@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="mb-4">Admin Panel</h2>
+
+<div class="card shadow p-4">
+
+<div class="table-responsive">
+
+<table class="table table-hover text-center align-middle">
+
+<thead class="table-dark">
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>ML</th>
+<th>AI</th>
+<th>NLP</th>
+<th>UHV</th>
+<th>AD LAB</th>
+<th>AI LAB</th>
+<th>MSWM</th>
+<th>Update</th>
+<th>Delete</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+{% for user in users %}
+
+<tr>
+
+<form action="/update_grade/{{ user.id }}" method="POST">
+
+<td>{{ user.id }}</td>
+
+<td>{{ user.username }}</td>
+
+<td>{{ user.email }}</td>
+
+<td>
+<input name="ML" value="{{ user.ML }}" class="form-control form-control-sm">
+</td>
+
+<td>
+<input name="AI" value="{{ user.AI }}" class="form-control form-control-sm">
+</td>
+
+<td>
+<input name="NLP" value="{{ user.NLP }}" class="form-control form-control-sm">
+</td>
+
+<td>
+<input name="UHV" value="{{ user.UHV }}" class="form-control form-control-sm">
+</td>
+
+<td>
+<input name="AD_LAB" value="{{ user.AD_LAB }}" class="form-control form-control-sm">
+</td>
+
+<td>
+<input name="AI_LAB" value="{{ user.AI_LAB }}" class="form-control form-control-sm">
+</td>
+
+<td>
+<input name="HMC" value="{{ user.HMC }}" class="form-control form-control-sm">
+</td>
+
+<td>
+<button class="btn btn-success btn-sm">Update</button>
+</td>
+
+<td>
+<a href="/delete_student/{{ user.id }}" class="btn btn-danger btn-sm">
+Delete
+</a>
+</td>
+
+</form>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+{% endblock %}

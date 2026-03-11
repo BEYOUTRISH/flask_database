@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="row mb-4">
+
+<div class="col-md-8">
+<h2>Welcome, {{ user.username }}</h2>
+<p class="text-muted">Here are your current semester grades.</p>
+</div>
+
+<div class="col-md-4 text-end">
+
+<div class="card dashboard-card p-3 bg-success text-white">
+
+<h5 class="mb-1">SGPA</h5>
+
+<h2>{{ sgpa }}</h2>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="card dashboard-card p-4">
+
+<h4 class="mb-3">My Grades</h4>
+
+<table class="table table-hover text-center">
+
+<thead class="table-dark">
+
+<tr>
+<th>Subject</th>
+<th>Grade</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>Machine Learning</td>
+<td>{{ user.ML }}</td>
+</tr>
+
+<tr>
+<td>Artificial Intelligence</td>
+<td>{{ user.AI }}</td>
+</tr>
+
+<tr>
+<td>Natural Language Processing</td>
+<td>{{ user.NLP }}</td>
+</tr>
+
+<tr>
+<td>UHV</td>
+<td>{{ user.UHV }}</td>
+</tr>
+
+<tr>
+<td>AD Lab</td>
+<td>{{ user.AD_LAB }}</td>
+</tr>
+
+<tr>
+<td>AI Lab</td>
+<td>{{ user.AI_LAB }}</td>
+</tr>
+
+<tr>
+<td>HMC</td>
+<td>{{ user.HMC }}</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+{% endblock %}

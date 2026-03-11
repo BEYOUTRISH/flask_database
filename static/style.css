@@ -1,0 +1,92 @@
+/* ---------- GLOBAL ---------- */
+
+body{
+    font-family: 'Poppins', Arial, sans-serif;
+    background:#f4f6fb;
+    margin:0;
+}
+
+/* ---------- AUTH PAGES ---------- */
+
+.auth-card{
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* form inputs */
+
+.form-control{
+    border-radius:8px;
+    padding:10px;
+}
+
+/* buttons */
+
+.btn{
+    border-radius:8px;
+}
+
+/* ---------- DASHBOARD ---------- */
+
+.dashboard-card{
+    border:none;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* ---------- TABLES (ADMIN PANEL) ---------- */
+
+table{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.table th{
+    background:#343a40;
+    color:white;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+/* ---------- PROFILE CARD ---------- */
+
+.profile-card{
+    border:none;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    padding:25px;
+}
+
+/* ---------- BUTTON IMPROVEMENTS ---------- */
+
+.btn-primary{
+    background:#4f46e5;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#4338ca;
+}
+
+.btn-success{
+    background:#16a34a;
+}
+
+.btn-success:hover{
+    background:#15803d;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width:768px){
+
+    .auth-card{
+        width:90%;
+    }
+
+}
